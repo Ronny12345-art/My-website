@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Strong Title for Google -->
+  <title>AGASOBANUYEHOUSE – Watch & Download Free Agasobanuye Movies & Series</title>
+
+  <!-- Strong Description -->
+  <meta name="description" content="AgasobanuyeHouse: Watch and download free Agasobanuye movies and series in Kinyarwanda. Latest films by Rocky, Sankara, Gaheza, Perfect, Saga, Master P and more. Stream online for free.">
+
+  <meta name="keywords" content="agasobanuye, agasobanuye movies, agasobanuye series, filime zasobanuwe, rocky, sankara, gaheza, free movies rwanda, agasobanuye house">
+  <meta name="author" content="AGASOBANUYEHOUSE">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph (WhatsApp, Facebook, Telegram, etc.) -->
+  <meta property="og:title" content="AGASOBANUYEHOUSE – Watch & Download Free Agasobanuye Movies & Series">
+  <meta property="og:description" content="Watch free Agasobanuye movies and series in Kinyarwanda. Latest films by Rocky, Sankara, Gaheza, Perfect, Saga and more. Stream online for free.">
+  <meta property="og:url" content="https://agasobanuyehouse.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AGASOBANUYEHOUSE">
+  <meta property="og:image" content="https://agasobanuyehouse.pages.dev/favicon.ico">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AGASOBANUYEHOUSE – Free Agasobanuye Movies & Series">
+  <meta name="twitter:description" content="Watch free Agasobanuye movies and series in Kinyarwanda. Latest films online.">
+
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg:#0b0b0b;--card:#161616;--accent:#e50914;--text:#fff;--muted:#a0a0a0}
+  body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif;line-height:1.5}
+
+  .navbar{position:fixed;top:0;width:100%;padding:1rem 4%;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(to bottom,rgba(0,0,0,.95),transparent);z-index:100;transition:.3s}
+  .navbar.scrolled{background:rgba(11,11,11,.97);backdrop-filter:blur(12px)}
+  .logo{font-size:1.9rem;font-weight:800;letter-spacing:-1px;text-decoration:none;color:inherit;cursor:pointer}
+  .logo span{color:var(--accent)}
+  .nav-links a{color:var(--muted);text-decoration:none;margin:0 1rem;font-weight:500;transition:.2s;cursor:pointer}
+  .nav-links a:hover,.nav-links a.active{color:#fff}
+
+  .search-box{display:flex;align-items:center;background:rgba(255,255,255,.08);border-radius:30px;padding:.55rem 1.1rem;gap:.6rem}
+  .search-box input{background:transparent;border:none;color:#fff;outline:none;width:200px;font-size:.95rem}
+  .search-box i{color:var(--muted)}
+
+  .hero{height:78vh;min-height:520px;background:linear-gradient(90deg,#0b0b0b 20%,transparent 70%),url('') center/cover no-repeat;display:flex;align-items:flex-end;padding:0 4% 5.5rem}
+  .hero-content{max-width:580px}
+  .hero-badge{display:inline-block;background:var(--accent);color:#fff;font-size:.75rem;font-weight:700;padding:.25rem .7rem;border-radius:4px;margin-bottom:.8rem;letter-spacing:1px}
+  .hero h1{font-size:3.4rem;font-weight:800;margin-bottom:1rem;text-shadow:0 4px 30px rgba(0,0,0,.7);line-height:1.1}
+  .hero-meta{display:flex;gap:.8rem;margin-bottom:1.8rem;flex-wrap:wrap}
+  .hero-meta span{background:rgba(255,255,255,.12);padding:.3rem .85rem;border-radius:5px;font-size:.9rem}
+  .btn-play{background:var(--accent);color:#fff;border:none;padding:.95rem 2rem;font-size:1.15rem;font-weight:600;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:.7rem;transition:.25s}
+  .btn-play:hover{background:#f40612;transform:scale(1.05)}
+
+  .filter-section{padding:1.8rem 4% .5rem}
+  .filter-section h3{font-size:1.15rem;margin-bottom:.9rem;color:#ddd}
+  .filter-btns{display:flex;gap:.7rem;overflow-x:auto;padding-bottom:.5rem;scrollbar-width:none}
+  .filter-btns::-webkit-scrollbar{display:none}
+  .filter-btn{background:#1f1f1f;color:#ccc;border:none;padding:.5rem 1.25rem;border-radius:25px;cursor:pointer;white-space:nowrap;font-size:.9rem;font-weight:500;transition:.2s}
+  .filter-btn:hover,.filter-btn.active{background:var(--accent);color:#fff}
+
+  .movies-section{padding:2rem 4% 4rem;padding-top:100px}
+  .section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+  .section-header h2{font-size:1.7rem}
+  .count{color:var(--muted);font-size:.95rem}
+  .movies-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:1.6rem}
+  .movie-card{background:var(--card);border-radius:10px;overflow:hidden;cursor:pointer;transition:transform .3s,box-shadow .3s;position:relative}
+  .movie-card:hover{transform:translateY(-10px) scale(1.03);box-shadow:0 20px 40px rgba(0,0,0,.5)}
+  .movie-card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+  .type-badge{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.75);color:#fff;font-size:.7rem;font-weight:700;padding:.2rem .55rem;border-radius:4px;text-transform:uppercase}
+  .play-overlay{position:absolute;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;opacity:0;transition:.3s}
+  .movie-card:hover .play-overlay{opacity:1}
+  .play-overlay i{font-size:2.3rem;color:#fff;background:var(--accent);width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .movie-info{padding:.9rem}
+  .movie-info h3{font-size:.98rem;margin-bottom:.35rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .movie-meta{font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between}
+
+  mark{background:#f5c518;color:#000;padding:0 2px;border-radius:2px}
+
+  .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:1000;align-items:center;justify-content:center;padding:1rem}
+  .modal.active{display:flex}
+  .modal-content{background:#141414;width:100%;max-width:960px;border-radius:12px;overflow:hidden;position:relative;max-height:95vh;overflow-y:auto}
+  .close-btn{position:absolute;top:12px;right:16px;font-size:1.9rem;color:#fff;cursor:pointer;z-index:20;background:rgba(0,0,0,.6);width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .video-wrapper{position:relative;padding-top:56.25%}
+  .video-wrapper iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none}
+  .modal-content h3{padding:1.1rem 1.5rem .8rem;font-size:1.35rem}
+  .season-title{font-size:1.1rem;font-weight:600;margin:1.2rem 0 .6rem;color:#ddd}
+  .episodes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.6rem;margin-bottom:.8rem}
+  .ep-btn{background:#222;border:none;color:#ccc;padding:.6rem .5rem;border-radius:6px;cursor:pointer;font-size:.85rem;transition:.2s}
+  .ep-btn:hover,.ep-btn.active{background:var(--accent);color:#fff}
+
+  footer{text-align:center;padding:2.2rem;color:#555;font-size:.9rem;border-top:1px solid #1a1a1a}
+
+  /* ========== MOBILE FIXES ========== */
+  @media (max-width: 768px) {
+    .navbar {
+      padding: 0.8rem 3%;
+      gap: 8px;
+    }
+    .logo {
+      font-size: 1.45rem;
+    }
+    .nav-links {
+      display: none;
+    }
+    .search-box {
+      flex: 1;
+      max-width: 170px;
+      padding: 0.45rem 0.9rem;
+    }
+    .search-box input {
+      width: 100% !important;
+      min-width: 0;
+      font-size: 0.9rem;
+    }
+    .hero h1 {
+      font-size: 2.3rem;
+    }
+    .movies-grid {
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 1.1rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .search-box {
+      max-width: 145px;
+    }
+    .logo {
+      font-size: 1.3rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo" onclick="goHome(); return false;">AGASOBANUYE<span>HOUSE</span></a>
+    <div class="nav-links">
+      <a href="#" class="active" onclick="goHome(); return false;">Home</a>
+      <a href="#" onclick="filterByType('movie'); return false;">Movies</a>
+      <a href="#" onclick="filterByType('series'); return false;">Series</a>
+      <a href="#latest">Latest</a>
+      <a href="#narrators">Narrators</a>
+    </div>
+    <div class="search-box">
+      <i class="fas fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search title or narrator...">
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <span class="hero-badge" id="heroType">MOVIE</span>
+      <h1 id="heroTitle">Loading...</h1>
+      <div class="hero-meta">
+        <span id="heroGenre"></span>
+        <span id="heroYear"></span>
+        <span id="heroNarrator"></span>
+      </div>
+      <button class="btn-play" onclick="playFeatured()">
+        <i class="fas fa-play"></i> Watch Now
+      </button>
+    </div>
+  </section>
+
+  <section class="filter-section" id="narrators">
+    <h3>Abasobanuzi</h3>
+    <div class="filter-btns" id="narratorBtns"></div>
+  </section>
+
+  <section class="filter-section">
+    <h3>Genres</h3>
+    <div class="filter-btns" id="genreBtns">
+      <button class="filter-btn active" data-type="genre" data-value="all">All</button>
+    </div>
+  </section>
+
+  <section class="movies-section" id="latest">
+    <div class="section-header">
+      <h2>Latest Agasobanuye</h2>
+      <span class="count" id="totalCount"></span>
+    </div>
+    <div class="movies-grid" id="moviesGrid"></div>
+  </section>
+
+  <div class="modal" id="playerModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closePlayer()">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <div class="video-wrapper">
+        <iframe id="playerFrame" src="" allowfullscreen allow="autoplay"></iframe>
+      </div>
+      <div id="episodesContainer" style="padding:0 1.5rem 1.5rem;"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 AgasobanuyeHouse • Free Agasobanuye Movies & Series</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
